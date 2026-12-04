@@ -2217,7 +2217,7 @@ HTML;
 				<div class="obbywiki-home__logo">{$logoSVG}</div>
 				<h1 class="obbywiki-home__title">Obby Wiki</h1>
 			</div>
-			<p class="obbywiki-home__tagline">The leading community-run and independent wiki for information and archives on Roblox obbies that anyone can contribute to.</p>
+			<p class="obbywiki-home__tagline">The largest independent and community-run wiki for information and archives on Roblox obbies that anyone can contribute to.</p>
 		</div>
 		<div class="obbywiki-home__actions">
 			<nav class="obbywiki-home__nav">{$navHTML}</nav>
