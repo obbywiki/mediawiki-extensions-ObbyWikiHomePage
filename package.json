@@ -11,9 +11,9 @@
 	"packageManager": "pnpm@12.16.1",
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"eslint": "^10.15.0",
-		"globals": "^17.0.0",
-		"markdownlint-cli": "^0.50.0",
+		"eslint": "^10.16.0",
+		"globals": "^17.15.0",
+		"markdownlint-cli": "^0.50.1",
 		"stylelint": "^17.16.0",
 		"stylelint-config-recommended": "^18.0.0"
 	}
